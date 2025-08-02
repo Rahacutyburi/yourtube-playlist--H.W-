@@ -1,0 +1,13 @@
+<head>
+
+<body bgcolor="lavender">
+    <center><img src="MV5BOGJjMTdjZTktZWQ0ZS00OTQ2LWIwZTEtYTZlYzZhNDIwNmE1XkEyXkFqcGc@._V1_.jpg" width="300x"
+            height="200px"></center>
+
+    <center><video controls "width=" 200" height="200" autoplay muted>
+            <source
+                src="Badtameez_Dil_Full_Song_HD_Yeh_Jawaani_Hai_Deewani__Ranbir_Kapoor,_Deepika_Padukone(360p) (2).mp4"
+                type="video/mp4">
+        </video></center>
+</body>
+</head>
